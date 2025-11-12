@@ -1,0 +1,134 @@
+.categories-page {
+  width: 100%;
+}
+
+.categories-page h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--fpt-dark-blue);
+  margin-bottom: 30px;
+}
+
+.category-form-section {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.category-form-section h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--fpt-dark-blue);
+  margin-bottom: 20px;
+}
+
+.category-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.categories-list-section h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--fpt-dark-blue);
+  margin-bottom: 20px;
+}
+
+.categories-table {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.categories-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.categories-table thead {
+  background: var(--gray-100);
+}
+
+.categories-table th {
+  padding: 16px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--gray-700);
+  border-bottom: 2px solid var(--gray-200);
+}
+
+.categories-table td {
+  padding: 16px;
+  border-bottom: 1px solid var(--gray-200);
+  color: var(--gray-800);
+}
+
+.categories-table tbody tr:hover {
+  background: var(--gray-50);
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-badge.active {
+  background: var(--success);
+  color: white;
+}
+
+.status-badge.inactive {
+  background: var(--gray-400);
+  color: white;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-button,
+.delete-button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.edit-button {
+  background: var(--fpt-blue);
+  color: white;
+}
+
+.edit-button:hover {
+  background: #0052a3;
+}
+
+.delete-button {
+  background: var(--error);
+  color: white;
+}
+
+.delete-button:hover:not(:disabled) {
+  background: #dc2626;
+}
+
+.delete-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: var(--error);
+  font-size: 11px;
+  line-height: 1.2;
+  margin-top: -2px;
+}
+

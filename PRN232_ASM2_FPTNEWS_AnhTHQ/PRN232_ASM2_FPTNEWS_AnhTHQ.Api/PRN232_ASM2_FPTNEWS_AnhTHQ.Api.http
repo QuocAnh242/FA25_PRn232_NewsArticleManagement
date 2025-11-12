@@ -1,0 +1,6 @@
+@PRN232_ASM2_FPTNEWS_AnhTHQ.Api_HostAddress = http://localhost:5113
+
+GET {{PRN232_ASM2_FPTNEWS_AnhTHQ.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

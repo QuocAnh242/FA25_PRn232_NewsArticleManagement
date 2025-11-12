@@ -1,0 +1,141 @@
+.article-detail {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.article-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.back-link {
+  color: var(--fpt-orange);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: #e55a2b;
+  text-decoration: underline;
+}
+
+.article-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-button,
+.delete-button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.edit-button {
+  background: var(--fpt-blue);
+  color: white;
+}
+
+.edit-button:hover {
+  background: #0052a3;
+}
+
+.delete-button {
+  background: var(--error);
+  color: white;
+}
+
+.delete-button:hover:not(:disabled) {
+  background: #dc2626;
+}
+
+.delete-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.article-content {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.article-meta-header {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.article-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--fpt-dark-blue);
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+.article-headline {
+  font-size: 20px;
+  color: var(--gray-600);
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.article-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  background: var(--gray-50);
+  border-radius: 8px;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.article-info strong {
+  color: var(--gray-700);
+}
+
+.article-body {
+  margin-bottom: 30px;
+}
+
+.article-content-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--gray-800);
+  white-space: pre-wrap;
+}
+
+.article-tags {
+  padding-top: 20px;
+  border-top: 1px solid var(--gray-200);
+}
+
+.article-tags strong {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--gray-700);
+}
+
+.tags-list {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 6px 12px;
+  background: var(--gray-100);
+  color: var(--gray-700);
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+

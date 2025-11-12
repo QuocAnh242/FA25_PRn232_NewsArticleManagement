@@ -1,0 +1,15 @@
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\bin\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.deps.json
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\bin\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.dll
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\bin\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.pdb
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\bin\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.dll
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\bin\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.pdb
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\obj\Debug\net8.0\PRN232_A.ABDCC9B8.Up2Date
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.dll
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\obj\Debug\net8.0\refint\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.dll
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.pdb
+C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\obj\Debug\net8.0\ref\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.dll

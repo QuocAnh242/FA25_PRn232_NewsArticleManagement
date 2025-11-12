@@ -1,0 +1,142 @@
+.users-page {
+  width: 100%;
+}
+
+.users-page h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--fpt-dark-blue);
+  margin-bottom: 30px;
+}
+
+.user-form-section {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.user-form-section h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--fpt-dark-blue);
+  margin-bottom: 20px;
+}
+
+.user-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.users-list-section h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--fpt-dark-blue);
+  margin-bottom: 20px;
+}
+
+.users-table {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.users-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.users-table thead {
+  background: var(--gray-100);
+}
+
+.users-table th {
+  padding: 16px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--gray-700);
+  border-bottom: 2px solid var(--gray-200);
+}
+
+.users-table td {
+  padding: 16px;
+  border-bottom: 1px solid var(--gray-200);
+  color: var(--gray-800);
+}
+
+.users-table tbody tr:hover {
+  background: var(--gray-50);
+}
+
+.role-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+}
+
+.role-1 {
+  background: var(--fpt-blue);
+}
+
+.role-2 {
+  background: var(--fpt-green);
+}
+
+.role-3 {
+  background: var(--fpt-orange);
+}
+
+.role-4 {
+  background: var(--gray-500);
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.pagination-button {
+  padding: 10px 20px;
+  background: white;
+  border: 2px solid var(--gray-200);
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.pagination-button:hover:not(:disabled) {
+  border-color: var(--fpt-orange);
+  color: var(--fpt-orange);
+}
+
+.pagination-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination-info {
+  font-weight: 600;
+  color: var(--gray-700);
+}
+
+.error-message {
+  color: var(--error);
+  font-size: 11px;
+  line-height: 1.2;
+  margin-top: -2px;
+}
+

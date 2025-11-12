@@ -1,0 +1,772 @@
+[
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Request.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.LoginResponse, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.AuthController",
+    "Method": "Register",
+    "RelativePath": "api/auth/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Request.RegisterRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.RegisterResponse, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.CategoryController",
+    "Method": "GetAllCategories",
+    "RelativePath": "api/categories",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.CategoryDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.CategoryController",
+    "Method": "CreateCategory",
+    "RelativePath": "api/categories",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Request.CreateCategory",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.CategoryDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.CategoryController",
+    "Method": "GetCategoryById",
+    "RelativePath": "api/categories/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.CategoryDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.CategoryController",
+    "Method": "UpdateCategory",
+    "RelativePath": "api/categories/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Request.UpdateCategory",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.CategoryDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.CategoryController",
+    "Method": "DeleteCategory",
+    "RelativePath": "api/categories/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.CategoryController",
+    "Method": "GetActiveCategories",
+    "RelativePath": "api/categories/active",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.CategoryDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.NewsArticleController",
+    "Method": "GetAllNewsArticles",
+    "RelativePath": "api/news-articles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.NewsArticleDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.NewsArticleController",
+    "Method": "CreateNewsArticle",
+    "RelativePath": "api/news-articles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Request.CreateNewsArticle",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.NewsArticleDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.NewsArticleController",
+    "Method": "GetNewsArticleById",
+    "RelativePath": "api/news-articles/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.NewsArticleDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.NewsArticleController",
+    "Method": "UpdateNewsArticle",
+    "RelativePath": "api/news-articles/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Request.UpdateNewsArticle",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.NewsArticleDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.NewsArticleController",
+    "Method": "DeleteNewsArticle",
+    "RelativePath": "api/news-articles/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.NewsArticleController",
+    "Method": "GetNewsArticlesByAuthor",
+    "RelativePath": "api/news-articles/author/{authorId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "authorId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.NewsArticleDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.NewsArticleController",
+    "Method": "GetNewsArticlesByCategory",
+    "RelativePath": "api/news-articles/category/{categoryId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "categoryId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.NewsArticleDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.NewsArticleController",
+    "Method": "GetNewsArticlesPaginated",
+    "RelativePath": "api/news-articles/paginated",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "categoryId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.NewsArticleController",
+    "Method": "GetRecentNewsArticles",
+    "RelativePath": "api/news-articles/recent",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "count",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.NewsArticleDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.NewsArticleController",
+    "Method": "SearchNewsArticles",
+    "RelativePath": "api/news-articles/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "searchTerm",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.NewsArticleDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.NewsArticleController",
+    "Method": "GetNewsArticlesByStatus",
+    "RelativePath": "api/news-articles/status/{status}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.NewsArticleDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.UserController",
+    "Method": "GetAllUsers",
+    "RelativePath": "api/users",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.UserDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.UserController",
+    "Method": "CreateUser",
+    "RelativePath": "api/users",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Request.CreateUser",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.UserDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.UserController",
+    "Method": "GetUserById",
+    "RelativePath": "api/users/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.UserDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.UserController",
+    "Method": "UpdateUser",
+    "RelativePath": "api/users/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Request.UpdateUser",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.UserDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.UserController",
+    "Method": "DeleteUser",
+    "RelativePath": "api/users/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.UserController",
+    "Method": "GetUserByEmail",
+    "RelativePath": "api/users/email/{email}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.UserDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.UserController",
+    "Method": "GetUsersPaginated",
+    "RelativePath": "api/users/paginated",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "role",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.UserController",
+    "Method": "UpdateProfile",
+    "RelativePath": "api/users/profile",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Request.UpdateUser",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.UserDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.UserController",
+    "Method": "GetUsersByRole",
+    "RelativePath": "api/users/role/{role}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "role",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.UserDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api.Controllers.UserController",
+    "Method": "SearchUsers",
+    "RelativePath": "api/users/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "searchTerm",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.Response.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[PRN232_ASM2_FPTNEWS_AnhTHQ.Application.DTOs.UserDto, PRN232_ASM2_FPTNEWS_AnhTHQ.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
