@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PRN232_ASM2_FPTNEWS_AnhTHQ.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4775b6066f0e88579aa3b3f67813655107a6d516")]
 [assembly: System.Reflection.AssemblyProductAttribute("PRN232_ASM2_FPTNEWS_AnhTHQ.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PRN232_ASM2_FPTNEWS_AnhTHQ.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

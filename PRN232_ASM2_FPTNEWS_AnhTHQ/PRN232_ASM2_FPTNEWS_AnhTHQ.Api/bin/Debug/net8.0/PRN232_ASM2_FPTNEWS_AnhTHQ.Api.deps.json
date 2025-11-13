@@ -8,8 +8,11 @@
     ".NETCoreApp,Version=v8.0": {
       "PRN232_ASM2_FPTNEWS_AnhTHQ.Api/1.0.0": {
         "dependencies": {
+          "Microsoft.AspNetCore.Authentication.JwtBearer": "8.0.20",
           "Microsoft.EntityFrameworkCore.Design": "9.0.9",
+          "Microsoft.EntityFrameworkCore.SqlServer": "9.0.9",
           "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.9",
+          "Microsoft.IdentityModel.Tokens": "8.14.0",
           "Microsoft.VisualStudio.Azure.Containers.Tools.Targets": "1.22.1",
           "MongoDB.Driver": "3.5.0",
           "PRN232_ASM2_FPTNEWS_AnhTHQ.Application": "1.0.0",

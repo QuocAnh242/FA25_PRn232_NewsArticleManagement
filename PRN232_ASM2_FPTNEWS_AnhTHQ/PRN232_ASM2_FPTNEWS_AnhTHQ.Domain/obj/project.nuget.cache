@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "oan5EovmNsA=",
+  "dgSpecHash": "ULKipYgzNFY=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj",
+  "projectFilePath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Admin\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
     "C:\\Users\\Admin\\.nuget\\packages\\microsoft.entityframeworkcore\\9.0.9\\microsoft.entityframeworkcore.9.0.9.nupkg.sha512",

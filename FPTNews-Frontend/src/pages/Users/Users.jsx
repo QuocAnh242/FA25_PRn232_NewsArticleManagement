@@ -3,13 +3,16 @@ import { useQuery, useMutation, useQueryClient } from 'react-query'
 import { userService } from '../../services/api/userService'
 import toast from 'react-hot-toast'
 import { useForm } from 'react-hook-form'
+import Modal from '../../components/Modal/Modal'
 import './Users.css'
 
 const Users = () => {
   const [editingId, setEditingId] = useState(null)
+  const [isEditModalOpen, setIsEditModalOpen] = useState(false)
   const [page, setPage] = useState(1)
   const queryClient = useQueryClient()
   const { register, handleSubmit, reset, formState: { errors } } = useForm()
+  const { register: registerEdit, handleSubmit: handleEditSubmit, reset: resetEdit, formState: { errors: editErrors } } = useForm()
 
   const { data, isLoading } = useQuery(
     ['users', page],
@@ -41,7 +44,8 @@ const Users = () => {
         toast.success(response?.message || 'User updated successfully')
         queryClient.invalidateQueries('users')
         setEditingId(null)
-        reset()
+        setIsEditModalOpen(false)
+        resetEdit()
       },
       onError: (error) => {
         const errorMessage = error.response?.data?.message || 'Failed to update user'
@@ -65,25 +69,27 @@ const Users = () => {
   )
 
   const onSubmit = (data) => {
-    if (editingId) {
-      updateMutation.mutate({ id: editingId, data })
-    } else {
-      createMutation.mutate(data)
-    }
+    createMutation.mutate(data)
+  }
+
+  const onEditSubmit = (data) => {
+    updateMutation.mutate({ id: editingId, data })
   }
 
   const handleEdit = (user) => {
     setEditingId(user.accountId)
-    reset({
+    setIsEditModalOpen(true)
+    resetEdit({
       accountName: user.accountName,
       accountEmail: user.accountEmail,
       accountRole: user.accountRole,
     })
   }
 
-  const handleCancel = () => {
+  const handleCloseEditModal = () => {
+    setIsEditModalOpen(false)
     setEditingId(null)
-    reset()
+    resetEdit()
   }
 
   const handleDelete = (id) => {
@@ -112,7 +118,7 @@ const Users = () => {
       <h1>Users Management</h1>
 
       <div className="user-form-section">
-        <h2>{editingId ? 'Edit User' : 'Create New User'}</h2>
+        <h2>Create New User</h2>
         <form onSubmit={handleSubmit(onSubmit)} className="user-form">
           <div className="form-row">
             <div className="form-group">
@@ -145,25 +151,23 @@ const Users = () => {
             </div>
           </div>
 
-          {!editingId && (
-            <div className="form-group">
-              <label>Password *</label>
-              <input
-                type="password"
-                {...register('accountPassword', {
-                  required: 'Password is required',
-                  minLength: {
-                    value: 6,
-                    message: 'Password must be at least 6 characters',
-                  },
-                })}
-                className={errors.accountPassword ? 'error' : ''}
-              />
-              {errors.accountPassword && (
-                <span className="error-message">{errors.accountPassword.message}</span>
-              )}
-            </div>
-          )}
+          <div className="form-group">
+            <label>Password *</label>
+            <input
+              type="password"
+              {...register('accountPassword', {
+                required: 'Password is required',
+                minLength: {
+                  value: 6,
+                  message: 'Password must be at least 6 characters',
+                },
+              })}
+              className={errors.accountPassword ? 'error' : ''}
+            />
+            {errors.accountPassword && (
+              <span className="error-message">{errors.accountPassword.message}</span>
+            )}
+          </div>
 
           <div className="form-group">
             <label>Role *</label>
@@ -183,17 +187,12 @@ const Users = () => {
           </div>
 
           <div className="form-actions">
-            {editingId && (
-              <button type="button" onClick={handleCancel} className="cancel-button">
-                Cancel
-              </button>
-            )}
             <button
               type="submit"
               className="submit-button"
-              disabled={createMutation.isLoading || updateMutation.isLoading}
+              disabled={createMutation.isLoading}
             >
-              {editingId ? 'Update' : 'Create'}
+              Create
             </button>
           </div>
         </form>
@@ -268,6 +267,79 @@ const Users = () => {
           </div>
         )}
       </div>
+
+      <Modal
+        isOpen={isEditModalOpen}
+        onClose={handleCloseEditModal}
+        title="Edit User"
+      >
+        <form onSubmit={handleEditSubmit(onEditSubmit)} className="user-form">
+          <div className="form-row">
+            <div className="form-group">
+              <label>Name *</label>
+              <input
+                {...registerEdit('accountName', { required: 'Name is required' })}
+                className={editErrors.accountName ? 'error' : ''}
+              />
+              {editErrors.accountName && (
+                <span className="error-message">{editErrors.accountName.message}</span>
+              )}
+            </div>
+
+            <div className="form-group">
+              <label>Email *</label>
+              <input
+                type="email"
+                {...registerEdit('accountEmail', {
+                  required: 'Email is required',
+                  pattern: {
+                    value: /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i,
+                    message: 'Invalid email address',
+                  },
+                })}
+                className={editErrors.accountEmail ? 'error' : ''}
+              />
+              {editErrors.accountEmail && (
+                <span className="error-message">{editErrors.accountEmail.message}</span>
+              )}
+            </div>
+          </div>
+
+          <div className="form-group">
+            <label>Role *</label>
+            <select
+              {...registerEdit('accountRole', { required: 'Role is required' })}
+              className={editErrors.accountRole ? 'error' : ''}
+            >
+              <option value="">Select Role</option>
+              <option value="1">Staff</option>
+              <option value="2">Lecturer</option>
+              <option value="3">Admin</option>
+              <option value="4">Member</option>
+            </select>
+            {editErrors.accountRole && (
+              <span className="error-message">{editErrors.accountRole.message}</span>
+            )}
+          </div>
+
+          <div className="form-actions">
+            <button
+              type="button"
+              onClick={handleCloseEditModal}
+              className="cancel-button"
+            >
+              Cancel
+            </button>
+            <button
+              type="submit"
+              className="submit-button"
+              disabled={updateMutation.isLoading}
+            >
+              Update
+            </button>
+          </div>
+        </form>
+      </Modal>
     </div>
   )
 }

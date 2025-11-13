@@ -3,12 +3,16 @@ import { useQuery, useMutation, useQueryClient } from 'react-query'
 import { categoryService } from '../../services/api/categoryService'
 import toast from 'react-hot-toast'
 import { useForm } from 'react-hook-form'
+import Modal from '../../components/Modal/Modal'
 import './Categories.css'
 
 const Categories = () => {
   const [editingId, setEditingId] = useState(null)
+  const [isEditModalOpen, setIsEditModalOpen] = useState(false)
+  const [editingCategory, setEditingCategory] = useState(null)
   const queryClient = useQueryClient()
   const { register, handleSubmit, reset, formState: { errors } } = useForm()
+  const { register: registerEdit, handleSubmit: handleEditSubmit, reset: resetEdit, formState: { errors: editErrors } } = useForm()
 
   const { data, isLoading } = useQuery('categories', async () => {
     const response = await categoryService.getAll()
@@ -37,7 +41,9 @@ const Categories = () => {
         toast.success(response?.message || 'Category updated successfully')
         queryClient.invalidateQueries('categories')
         setEditingId(null)
-        reset()
+        setIsEditModalOpen(false)
+        setEditingCategory(null)
+        resetEdit()
       },
       onError: (error) => {
         const errorMessage = error.response?.data?.message || 'Failed to update category'
@@ -61,42 +67,44 @@ const Categories = () => {
   )
 
   const onSubmit = (data) => {
-    if (editingId) {
-      // For update, all fields are optional
-      const submitData = {
-        categoryName: data.categoryName || undefined,
-        categoryDescription: data.categoryDescription || null,
-        parentCategoryId: data.parentCategoryId && data.parentCategoryId !== '' 
-          ? parseInt(data.parentCategoryId) 
-          : null,
-        isActive: data.isActive !== undefined ? Boolean(data.isActive) : undefined,
-      }
-
-      // Remove undefined fields
-      Object.keys(submitData).forEach(key => {
-        if (submitData[key] === undefined) {
-          delete submitData[key]
-        }
-      })
-
-      updateMutation.mutate({ id: editingId, data: submitData })
-    } else {
-      // For create, all required fields must be present
-      const submitData = {
-        categoryName: data.categoryName,
-        categoryDescription: data.categoryDescription || null,
-        parentCategoryId: data.parentCategoryId && data.parentCategoryId !== '' 
-          ? parseInt(data.parentCategoryId) 
-          : null,
-        isActive: Boolean(data.isActive),
-      }
-      createMutation.mutate(submitData)
+    // For create, all required fields must be present
+    const submitData = {
+      categoryName: data.categoryName,
+      categoryDescription: data.categoryDescription || null,
+      parentCategoryId: data.parentCategoryId && data.parentCategoryId !== '' 
+        ? parseInt(data.parentCategoryId) 
+        : null,
+      isActive: Boolean(data.isActive),
     }
+    createMutation.mutate(submitData)
+  }
+
+  const onEditSubmit = (data) => {
+    // For update, all fields are optional
+    const submitData = {
+      categoryName: data.categoryName || undefined,
+      categoryDescription: data.categoryDescription || null,
+      parentCategoryId: data.parentCategoryId && data.parentCategoryId !== '' 
+        ? parseInt(data.parentCategoryId) 
+        : null,
+      isActive: data.isActive !== undefined ? Boolean(data.isActive) : undefined,
+    }
+
+    // Remove undefined fields
+    Object.keys(submitData).forEach(key => {
+      if (submitData[key] === undefined) {
+        delete submitData[key]
+      }
+    })
+
+    updateMutation.mutate({ id: editingId, data: submitData })
   }
 
   const handleEdit = (category) => {
     setEditingId(category.categoryId)
-    reset({
+    setEditingCategory(category)
+    setIsEditModalOpen(true)
+    resetEdit({
       categoryName: category.categoryName,
       categoryDescription: category.categoryDescription,
       parentCategoryId: category.parentCategoryId || '',
@@ -104,9 +112,11 @@ const Categories = () => {
     })
   }
 
-  const handleCancel = () => {
+  const handleCloseEditModal = () => {
+    setIsEditModalOpen(false)
     setEditingId(null)
-    reset()
+    setEditingCategory(null)
+    resetEdit()
   }
 
   const handleDelete = (id) => {
@@ -122,7 +132,7 @@ const Categories = () => {
       <h1>Categories Management</h1>
 
       <div className="category-form-section">
-        <h2>{editingId ? 'Edit Category' : 'Create New Category'}</h2>
+        <h2>Create New Category</h2>
         <form onSubmit={handleSubmit(onSubmit)} className="category-form">
           <div className="form-group">
             <label>Category Name *</label>
@@ -147,7 +157,7 @@ const Categories = () => {
             <label>Parent Category</label>
             <select {...register('parentCategoryId')}>
               <option value="">None</option>
-              {data?.filter(c => c.categoryId !== editingId).map((cat) => (
+              {data?.map((cat) => (
                 <option key={cat.categoryId} value={cat.categoryId}>
                   {cat.categoryName}
                 </option>
@@ -163,17 +173,12 @@ const Categories = () => {
           </div>
 
           <div className="form-actions">
-            {editingId && (
-              <button type="button" onClick={handleCancel} className="cancel-button">
-                Cancel
-              </button>
-            )}
             <button
               type="submit"
               className="submit-button"
-              disabled={createMutation.isLoading || updateMutation.isLoading}
+              disabled={createMutation.isLoading}
             >
-              {editingId ? 'Update' : 'Create'}
+              Create
             </button>
           </div>
         </form>
@@ -226,6 +231,69 @@ const Categories = () => {
           </table>
         </div>
       </div>
+
+      <Modal
+        isOpen={isEditModalOpen}
+        onClose={handleCloseEditModal}
+        title="Edit Category"
+      >
+        <form onSubmit={handleEditSubmit(onEditSubmit)} className="category-form">
+          <div className="form-group">
+            <label>Category Name *</label>
+            <input
+              {...registerEdit('categoryName', { required: 'Category name is required' })}
+              className={editErrors.categoryName ? 'error' : ''}
+            />
+            {editErrors.categoryName && (
+              <span className="error-message">{editErrors.categoryName.message}</span>
+            )}
+          </div>
+
+          <div className="form-group">
+            <label>Description</label>
+            <textarea
+              {...registerEdit('categoryDescription')}
+              rows={3}
+            />
+          </div>
+
+          <div className="form-group">
+            <label>Parent Category</label>
+            <select {...registerEdit('parentCategoryId')}>
+              <option value="">None</option>
+              {data?.filter(c => c.categoryId !== editingId).map((cat) => (
+                <option key={cat.categoryId} value={cat.categoryId}>
+                  {cat.categoryName}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <div className="form-group checkbox-group">
+            <label>
+              <input type="checkbox" {...registerEdit('isActive')} />
+              Active
+            </label>
+          </div>
+
+          <div className="form-actions">
+            <button
+              type="button"
+              onClick={handleCloseEditModal}
+              className="cancel-button"
+            >
+              Cancel
+            </button>
+            <button
+              type="submit"
+              className="submit-button"
+              disabled={updateMutation.isLoading}
+            >
+              Update
+            </button>
+          </div>
+        </form>
+      </Modal>
     </div>
   )
 }

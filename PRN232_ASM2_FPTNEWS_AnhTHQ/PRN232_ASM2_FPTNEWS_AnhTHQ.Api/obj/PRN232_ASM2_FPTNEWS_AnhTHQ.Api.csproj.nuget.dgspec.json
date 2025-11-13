@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj": {}
+    "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj": {
+    "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj",
+        "projectUniqueName": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj",
         "projectName": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api",
-        "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj",
+        "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\obj\\",
+        "outputPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,11 +33,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj": {
-                "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj"
+              "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj": {
+                "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj"
               },
-              "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure.csproj"
+              "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure.csproj"
               }
             }
           }
@@ -58,15 +58,27 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.20, )"
+            },
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
               "target": "Package",
               "version": "[9.0.9, )"
             },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
             "Microsoft.Extensions.Options.ConfigurationExtensions": {
               "target": "Package",
               "version": "[9.0.9, )"
+            },
+            "Microsoft.IdentityModel.Tokens": {
+              "target": "Package",
+              "version": "[8.14.0, )"
             },
             "Microsoft.VisualStudio.Azure.Containers.Tools.Targets": {
               "target": "Package",
@@ -108,14 +120,14 @@
         }
       }
     },
-    "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj": {
+    "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj",
+        "projectUniqueName": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj",
         "projectName": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application",
-        "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj",
+        "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\obj\\",
+        "outputPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -137,8 +149,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj": {
-                "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj"
+              "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj": {
+                "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj"
               }
             }
           }
@@ -192,14 +204,14 @@
         }
       }
     },
-    "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj": {
+    "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj",
         "projectName": "PRN232_ASM2_FPTNEWS_AnhTHQ.Domain",
-        "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj",
+        "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\obj\\",
+        "outputPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -272,14 +284,14 @@
         }
       }
     },
-    "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure.csproj": {
+    "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure.csproj",
         "projectName": "PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure",
-        "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure.csproj",
+        "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\obj\\",
+        "outputPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -301,11 +313,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj": {
-                "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj"
+              "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj": {
+                "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj"
               },
-              "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj": {
-                "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj"
+              "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj": {
+                "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj"
               }
             }
           }

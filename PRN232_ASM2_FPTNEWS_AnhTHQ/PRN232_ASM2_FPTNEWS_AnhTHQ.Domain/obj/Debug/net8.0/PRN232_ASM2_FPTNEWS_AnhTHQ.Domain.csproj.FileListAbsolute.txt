@@ -10,3 +10,16 @@ C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PR
 C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\obj\Debug\net8.0\refint\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.dll
 C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.pdb
 C:\Users\Admin\OneDrive\Desktop\PRN232_ASM2_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\obj\Debug\net8.0\ref\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.dll
+C:\Users\Admin\OneDrive\Desktop\FA25_PRn232_NewsArticleManagement\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\bin\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.deps.json
+C:\Users\Admin\OneDrive\Desktop\FA25_PRn232_NewsArticleManagement\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\bin\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.dll
+C:\Users\Admin\OneDrive\Desktop\FA25_PRn232_NewsArticleManagement\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\bin\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.pdb
+C:\Users\Admin\OneDrive\Desktop\FA25_PRn232_NewsArticleManagement\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Desktop\FA25_PRn232_NewsArticleManagement\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\FA25_PRn232_NewsArticleManagement\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\FA25_PRn232_NewsArticleManagement\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\FA25_PRn232_NewsArticleManagement\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\FA25_PRn232_NewsArticleManagement\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.sourcelink.json
+C:\Users\Admin\OneDrive\Desktop\FA25_PRn232_NewsArticleManagement\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.dll
+C:\Users\Admin\OneDrive\Desktop\FA25_PRn232_NewsArticleManagement\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\obj\Debug\net8.0\refint\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.dll
+C:\Users\Admin\OneDrive\Desktop\FA25_PRn232_NewsArticleManagement\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\obj\Debug\net8.0\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.pdb
+C:\Users\Admin\OneDrive\Desktop\FA25_PRn232_NewsArticleManagement\PRN232_ASM2_FPTNEWS_AnhTHQ\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain\obj\Debug\net8.0\ref\PRN232_ASM2_FPTNEWS_AnhTHQ.Domain.dll

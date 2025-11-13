@@ -1,41 +1,41 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\",
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1C342882-550E-4684-849A-0BD7C2A06D7C}|PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj|c:\\users\\admin\\onedrive\\desktop\\prn232_asm2_anhthq\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1C342882-550E-4684-849A-0BD7C2A06D7C}|PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj|c:\\users\\admin\\onedrive\\desktop\\fa25_prn232_newsarticlemanagement\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1C342882-550E-4684-849A-0BD7C2A06D7C}|PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj|solutionrelative:prn232_asm2_fptnews_anhthq.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C342882-550E-4684-849A-0BD7C2A06D7C}|PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj|c:\\users\\admin\\onedrive\\desktop\\prn232_asm2_anhthq\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1C342882-550E-4684-849A-0BD7C2A06D7C}|PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj|c:\\users\\admin\\onedrive\\desktop\\fa25_prn232_newsarticlemanagement\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1C342882-550E-4684-849A-0BD7C2A06D7C}|PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj|solutionrelative:prn232_asm2_fptnews_anhthq.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7EC14063-4420-4E92-BF7F-3A0116E2AA5D}|PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj|c:\\users\\admin\\onedrive\\desktop\\prn232_asm2_anhthq\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.application\\dtos\\response\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7EC14063-4420-4E92-BF7F-3A0116E2AA5D}|PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj|c:\\users\\admin\\onedrive\\desktop\\fa25_prn232_newsarticlemanagement\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.application\\dtos\\response\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7EC14063-4420-4E92-BF7F-3A0116E2AA5D}|PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj|solutionrelative:prn232_asm2_fptnews_anhthq.application\\dtos\\response\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7EC14063-4420-4E92-BF7F-3A0116E2AA5D}|PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj|c:\\users\\admin\\onedrive\\desktop\\prn232_asm2_anhthq\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.application\\dtos\\errorreponse\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7EC14063-4420-4E92-BF7F-3A0116E2AA5D}|PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj|c:\\users\\admin\\onedrive\\desktop\\fa25_prn232_newsarticlemanagement\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.application\\dtos\\errorreponse\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7EC14063-4420-4E92-BF7F-3A0116E2AA5D}|PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj|solutionrelative:prn232_asm2_fptnews_anhthq.application\\dtos\\errorreponse\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7EC14063-4420-4E92-BF7F-3A0116E2AA5D}|PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj|c:\\users\\admin\\onedrive\\desktop\\prn232_asm2_anhthq\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.application\\dtos\\errorreponse\\errorcodes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7EC14063-4420-4E92-BF7F-3A0116E2AA5D}|PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj|c:\\users\\admin\\onedrive\\desktop\\fa25_prn232_newsarticlemanagement\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.application\\dtos\\errorreponse\\errorcodes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7EC14063-4420-4E92-BF7F-3A0116E2AA5D}|PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj|solutionrelative:prn232_asm2_fptnews_anhthq.application\\dtos\\errorreponse\\errorcodes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{80A36111-A50D-4CA4-8524-40D3FD9150B1}|PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure.csproj|c:\\users\\admin\\onedrive\\desktop\\prn232_asm2_anhthq\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.infrastructure\\repositories\\authrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{80A36111-A50D-4CA4-8524-40D3FD9150B1}|PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure.csproj|c:\\users\\admin\\onedrive\\desktop\\fa25_prn232_newsarticlemanagement\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.infrastructure\\repositories\\authrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{80A36111-A50D-4CA4-8524-40D3FD9150B1}|PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure.csproj|solutionrelative:prn232_asm2_fptnews_anhthq.infrastructure\\repositories\\authrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C342882-550E-4684-849A-0BD7C2A06D7C}|PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj|c:\\users\\admin\\onedrive\\desktop\\prn232_asm2_anhthq\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{1C342882-550E-4684-849A-0BD7C2A06D7C}|PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj|c:\\users\\admin\\onedrive\\desktop\\fa25_prn232_newsarticlemanagement\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{1C342882-550E-4684-849A-0BD7C2A06D7C}|PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj|solutionrelative:prn232_asm2_fptnews_anhthq.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C342882-550E-4684-849A-0BD7C2A06D7C}|PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj|c:\\users\\admin\\onedrive\\desktop\\prn232_asm2_anhthq\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.api\\controllers\\newsarticlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1C342882-550E-4684-849A-0BD7C2A06D7C}|PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj|c:\\users\\admin\\onedrive\\desktop\\fa25_prn232_newsarticlemanagement\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.api\\controllers\\newsarticlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1C342882-550E-4684-849A-0BD7C2A06D7C}|PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api.csproj|solutionrelative:prn232_asm2_fptnews_anhthq.api\\controllers\\newsarticlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7EC14063-4420-4E92-BF7F-3A0116E2AA5D}|PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj|c:\\users\\admin\\onedrive\\desktop\\prn232_asm2_anhthq\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7EC14063-4420-4E92-BF7F-3A0116E2AA5D}|PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj|c:\\users\\admin\\onedrive\\desktop\\fa25_prn232_newsarticlemanagement\\prn232_asm2_fptnews_anhthq\\prn232_asm2_fptnews_anhthq.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7EC14063-4420-4E92-BF7F-3A0116E2AA5D}|PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application.csproj|solutionrelative:prn232_asm2_fptnews_anhthq.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -46,128 +46,120 @@
       "DocumentGroups": [
         {
           "DockedHeight": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Program.cs",
-              "RelativeDocumentMoniker": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Program.cs",
-              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Program.cs",
-              "RelativeToolTip": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Program.cs",
-              "ViewState": "AgIAANUAAAAAAAAAAAAAAKIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T17:55:59.766Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Program.cs",
+              "RelativeDocumentMoniker": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Program.cs",
+              "RelativeToolTip": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Program.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAAAKIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T17:55:59.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 5,
               "Title": "AuthRepos.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\Repositories\\AuthRepos.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\Repositories\\AuthRepos.cs",
               "RelativeDocumentMoniker": "PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\Repositories\\AuthRepos.cs",
-              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\Repositories\\AuthRepos.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\Repositories\\AuthRepos.cs",
               "RelativeToolTip": "PRN232_ASM2_FPTNEWS_AnhTHQ.Infrastructure\\Repositories\\AuthRepos.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T17:54:09.875Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-12T17:54:09.875Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\appsettings.json",
               "RelativeDocumentMoniker": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\appsettings.json",
-              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\appsettings.json",
               "RelativeToolTip": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\appsettings.json",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-12T17:44:45.854Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-12T17:44:45.854Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Controllers\\AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Controllers\\AuthController.cs",
               "RelativeToolTip": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Controllers\\AuthController.cs",
               "ViewState": "AgIAACoAAAAAAAAAAAAYwB4AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T17:43:35.657Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-12T17:43:35.657Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "ErrorCodes.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\ErrorReponse\\ErrorCodes.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\ErrorReponse\\ErrorCodes.cs",
               "RelativeDocumentMoniker": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\ErrorReponse\\ErrorCodes.cs",
-              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\ErrorReponse\\ErrorCodes.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\ErrorReponse\\ErrorCodes.cs",
               "RelativeToolTip": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\ErrorReponse\\ErrorCodes.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T17:44:27.772Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-12T17:44:27.772Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "ErrorResponse.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\ErrorReponse\\ErrorResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\ErrorReponse\\ErrorResponse.cs",
               "RelativeDocumentMoniker": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\ErrorReponse\\ErrorResponse.cs",
-              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\ErrorReponse\\ErrorResponse.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\ErrorReponse\\ErrorResponse.cs",
               "RelativeToolTip": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\ErrorReponse\\ErrorResponse.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T17:44:25.072Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-12T17:44:25.072Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "ApiResponse.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\Response\\ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\Response\\ApiResponse.cs",
               "RelativeDocumentMoniker": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\Response\\ApiResponse.cs",
-              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\Response\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\Response\\ApiResponse.cs",
               "RelativeToolTip": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\DTOs\\Response\\ApiResponse.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAzwAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T17:45:07.84Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-12T17:45:07.84Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "NewsArticleController.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Controllers\\NewsArticleController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Controllers\\NewsArticleController.cs",
               "RelativeDocumentMoniker": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Controllers\\NewsArticleController.cs",
-              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Controllers\\NewsArticleController.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Controllers\\NewsArticleController.cs",
               "RelativeToolTip": "PRN232_ASM2_FPTNEWS_AnhTHQ.Api\\Controllers\\NewsArticleController.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAYwIgAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T17:52:39.369Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-12T17:52:39.369Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\Services\\AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\Services\\AuthService.cs",
               "RelativeDocumentMoniker": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\Services\\AuthService.cs",
-              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\PRN232_ASM2_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\FA25_PRn232_NewsArticleManagement\\PRN232_ASM2_FPTNEWS_AnhTHQ\\PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\Services\\AuthService.cs",
               "RelativeToolTip": "PRN232_ASM2_FPTNEWS_AnhTHQ.Application\\Services\\AuthService.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T17:30:28.589Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-12T17:30:28.589Z"
             }
           ]
         },
